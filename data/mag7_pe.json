@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-12-03T21:07:17.369572+00:00",
+  "asOf": "2026-12-04T10:46:11.443179+00:00",
   "rows": [
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "sector": "Technology",
       "price": 346.85,
-      "trailingPE": 38.62,
+      "trailingPE": 39.06,
       "forwardPE": 32.81,
-      "avgPE5y": 23.82,
+      "avgPE5y": 24.09,
       "return1M": -2.02,
       "signal": "above avg"
     },
@@ -50,9 +50,9 @@
       "name": "NVIDIA Corporation",
       "sector": "Technology",
       "price": 150.57,
-      "trailingPE": 16.17,
+      "trailingPE": 16.3,
       "forwardPE": 9.07,
-      "avgPE5y": 10.98,
+      "avgPE5y": 11.07,
       "return1M": -1.14,
       "signal": "above avg"
     },
