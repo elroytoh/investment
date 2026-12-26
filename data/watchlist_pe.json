@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25T01:38:20.318146+00:00",
+  "asOf": "2026-12-26T01:31:38.324516+00:00",
   "benchmarks": [
     {
       "ticker": "SPY",
@@ -48,17 +48,6 @@
       "signal": "above avg"
     },
     {
-      "ticker": "GOOGL",
-      "name": "GOOGL",
-      "sector": "Unknown",
-      "price": 292.91,
-      "trailingPE": 15.15,
-      "forwardPE": 19.02,
-      "avgPE5y": 9.72,
-      "return1M": -0.69,
-      "signal": "above avg"
-    },
-    {
       "ticker": "NVDA",
       "name": "NVDA",
       "sector": "Unknown",
@@ -67,6 +56,17 @@
       "forwardPE": 8.52,
       "avgPE5y": 10.97,
       "return1M": -6.88,
+      "signal": "above avg"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "GOOGL",
+      "sector": "Unknown",
+      "price": 292.91,
+      "trailingPE": 15.3,
+      "forwardPE": 18.94,
+      "avgPE5y": 9.81,
+      "return1M": -0.69,
       "signal": "above avg"
     },
     {
@@ -129,9 +129,9 @@
       "name": "AMZN",
       "sector": "Unknown",
       "price": 274.21,
-      "trailingPE": 22.2,
+      "trailingPE": 22.17,
       "forwardPE": 25.08,
-      "avgPE5y": 14.59,
+      "avgPE5y": 14.56,
       "return1M": 5.98,
       "signal": "above avg"
     },
