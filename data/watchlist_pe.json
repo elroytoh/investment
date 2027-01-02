@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01T02:01:11.163000+00:00",
+  "asOf": "2027-01-02T02:08:51.040646+00:00",
   "benchmarks": [
     {
       "ticker": "SPY",
@@ -206,9 +206,9 @@
       "name": "KO",
       "sector": "Unknown",
       "price": 93.24,
-      "trailingPE": 27.34,
-      "forwardPE": 26.39,
-      "avgPE5y": 18.73,
+      "trailingPE": 27.5,
+      "forwardPE": 26.45,
+      "avgPE5y": 18.84,
       "return1M": -2.27,
       "signal": "above avg"
     },
